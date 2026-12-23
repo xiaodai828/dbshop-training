@@ -1,0 +1,11 @@
+data
+.env
+.git
+.gitignore
+__pycache__
+*.pyc
+.venv
+venv
+start.bat
+start.sh
+README.md
